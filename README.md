@@ -1,0 +1,5 @@
+This project develops a one-step-ahead forecasting framework for U.S. Initial Jobless Claims, a high-frequency leading indicator of labor market conditions and business-cycle turning points. The analysis combines weekly unemployment insurance claims with monthly unemployment data and S&P 500 market dynamics to capture macro-financial interdependencies relevant for short-term economic forecasting.
+
+The modeling pipeline evolves from univariate ARIMA/GARCH benchmarks to a multivariate Vector Autoregressive model augmented with a DCC-GARCH specification for conditional volatility and time-varying correlations. The final restricted VAR model incorporates Initial Jobless Claims, the Unemployment Level, and the S&P 500 index, with careful treatment of mixed-frequency alignment, publication-date lagging, and structural-break robustness.
+
+Out-of-sample rolling forecasts show that the multivariate specification outperforms both a univariate ARIMA benchmark and a naive lag-1 model, demonstrating the value of macro-financial covariates and volatility modeling for short-term labor market forecasting.
